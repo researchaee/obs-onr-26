@@ -183,3 +183,7 @@ Momento,Fonte,Indicador,LinhasNovas,PeriodoDe,PeriodoAte,Estado,Mensagem
 2026-12-30T13:07:37Z,IPMA,t2m-p1d-continental-obssup-idw-concelhos-20d.csv,834,2026-12-10,2026-12-29,OK,
 2026-12-30T13:07:37Z,IPMA,et0-p1d-continental-obssup-idw-concelhos-20d.csv,0,2026-05-31,2026-06-19,ATRASO,último dia publicado pelo IPMA tem 194 dias
 2026-12-30T13:07:37Z,IPMA,"ET0 (mapa do site do IPMA, últimos 7 dias)",278,2026-12-23,2026-12-29,OK,
+2026-12-31T13:27:15Z,IPMA,prec-p1d-continental-obssup-idw-concelhos-20d.csv,278,2026-12-11,2026-12-30,OK,
+2026-12-31T13:27:15Z,IPMA,t2m-p1d-continental-obssup-idw-concelhos-20d.csv,834,2026-12-11,2026-12-30,OK,
+2026-12-31T13:27:15Z,IPMA,et0-p1d-continental-obssup-idw-concelhos-20d.csv,0,2026-05-31,2026-06-19,ATRASO,último dia publicado pelo IPMA tem 195 dias
+2026-12-31T13:27:15Z,IPMA,"ET0 (mapa do site do IPMA, últimos 7 dias)",278,2026-12-24,2026-12-30,OK,
